@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/Loay/static/css/main.86dba499.css",
+    "main.js": "/Loay/static/js/main.db3bd8b6.js",
+    "static/js/478.8ad8245f.chunk.js": "/Loay/static/js/478.8ad8245f.chunk.js",
+    "static/css/363.727242fc.chunk.css": "/Loay/static/css/363.727242fc.chunk.css",
+    "static/js/363.9712cfbc.chunk.js": "/Loay/static/js/363.9712cfbc.chunk.js",
+    "static/js/192.8e91b00c.chunk.js": "/Loay/static/js/192.8e91b00c.chunk.js",
+    "static/css/569.fcf14f58.chunk.css": "/Loay/static/css/569.fcf14f58.chunk.css",
+    "static/js/569.74e07541.chunk.js": "/Loay/static/js/569.74e07541.chunk.js",
+    "static/media/img1.jpg": "/Loay/static/media/img1.5f78bf5222da1ffe9148.jpg",
+    "static/media/logo3.jpg": "/Loay/static/media/logo3.d8a1fc01ed870503cd7a.jpg",
+    "index.html": "/Loay/index.html",
+    "main.86dba499.css.map": "/Loay/static/css/main.86dba499.css.map",
+    "main.db3bd8b6.js.map": "/Loay/static/js/main.db3bd8b6.js.map",
+    "478.8ad8245f.chunk.js.map": "/Loay/static/js/478.8ad8245f.chunk.js.map",
+    "363.727242fc.chunk.css.map": "/Loay/static/css/363.727242fc.chunk.css.map",
+    "363.9712cfbc.chunk.js.map": "/Loay/static/js/363.9712cfbc.chunk.js.map",
+    "192.8e91b00c.chunk.js.map": "/Loay/static/js/192.8e91b00c.chunk.js.map",
+    "569.fcf14f58.chunk.css.map": "/Loay/static/css/569.fcf14f58.chunk.css.map",
+    "569.74e07541.chunk.js.map": "/Loay/static/js/569.74e07541.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.86dba499.css",
+    "static/js/main.db3bd8b6.js"
+  ]
+}
